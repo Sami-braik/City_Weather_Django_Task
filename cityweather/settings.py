@@ -11,6 +11,8 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 """
 
 from pathlib import Path
+from dotenv import load_dotenv
+from . import database 
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -73,20 +75,8 @@ WSGI_APPLICATION = 'cityweather.wsgi.application'
 
 # Database
 # https://docs.djangoproject.com/en/6.0/ref/settings/#databases
-
-DATABASES = {
-    'default': {
-        'ENGINE': 'mssql',
-        'NAME': 'CITY_WEATHER_DJANGO',
-        'HOST' : r"DESKTOP-BF0UD5H\SQLMAIN",
-        "PORT" :"",
-        "OPTIONS":{
-            "driver": "ODBC Driver 18 for SQL Server",
-            "trusted_connection": "yes",
-            "extra_params": "TrustServerCertificate=yes",
-        },
-    }
-}
+load_dotenv(BASE_DIR / ".env")
+DATABASES = database.database_config()
 
 
 # Password validation
