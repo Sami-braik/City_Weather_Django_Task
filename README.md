@@ -27,13 +27,13 @@ I built this project to practice:
 - Open-Meteo API
 
 ## 📁 Main code files
-- city/views.py — displays the webpage and handles the weather request.
-- city/weather_service.py — controls the process of finding the city and getting its weather.
-- city/weather_api.py — communicates with the Open-Meteo API.
-- city/city_repository.py — reads and saves city coordinates in the database.
-- city/models.py — defines the City database model.
-- city/templates/index.html — contains the webpage.
-- city/static/assets/index.js — checks the input and displays the weather.
+- `city/views.py` — displays the webpage and handles the weather request.
+- `city/weather_service.py` — controls the process of finding the city and getting its weather.
+- `city/weather_api.py` — communicates with the Open-Meteo API.
+- `city/city_repository.py` — reads and saves city coordinates in the database.
+- `city/models.py` — defines the City database model.
+- `city/templates/index.html` — contains the webpage.
+- `city/static/assets/index.js` — checks the input and displays the weather.
 
 ## ✨ What I learned
 This project helped me practice connecting Django, a database, a webpage, and an external API in one application.
